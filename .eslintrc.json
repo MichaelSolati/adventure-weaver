@@ -1,0 +1,17 @@
+{
+  "extends": [
+    "./node_modules/gts/",
+    "next/core-web-vitals",
+    "next/typescript"
+  ],
+  "plugins": [
+    "simple-import-sort"
+  ],
+  "rules": {
+    "simple-import-sort/imports": "error",
+    "simple-import-sort/exports": "error"
+  },
+  "ignorePatterns": [
+    ".next/"
+  ]
+}
